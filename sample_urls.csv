@@ -1,0 +1,6 @@
+url
+https://www.example.com/login
+http://203.0.113.25/verify
+http://paypal-account-check.example.invalid/session
+https://accounts.google.com/
+http://very-long-subdomain.account.verify.example.top/login
